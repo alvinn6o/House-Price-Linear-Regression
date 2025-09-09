@@ -1,0 +1,24 @@
+# Core numerics + ML
+numpy>=1.26
+pandas>=2.2
+scipy>=1.11
+scikit-learn>=1.4
+
+# Modeling diagnostics (OLS summary, tests)
+statsmodels>=0.14
+
+# Viz
+matplotlib>=3.8
+seaborn>=0.13
+
+# Data loading helpers
+openml>=0.14.2     # fetch Ames via OpenML if you want
+kaggle>=1.6.17     # optional: download Ames/King County from Kaggle
+
+# IO / performance
+pyarrow>=15.0.0
+
+# Notebooks / UX (optional but handy)
+jupyterlab>=4.2
+ipykernel>=6.29
+tqdm>=4.66
